@@ -1,5 +1,18 @@
 [
   {
+    "issue": "2026144",
+    "openTime": "2026-12-15",
+    "frontWinningNum": "10 13 27 30 31 32",
+    "backWinningNum": "08",
+    "seqFrontWinningNum": "31 27 13 32 30 10",
+    "seqBackWinningNum": "08",
+    "saleMoney": "392317168",
+    "r9SaleMoney": "",
+    "prizePoolMoney": "1316200893",
+    "week": "星期二",
+    "winnerDetails": []
+  },
+  {
     "issue": "2026143",
     "openTime": "2026-12-13",
     "frontWinningNum": "07 15 17 21 27 30",
